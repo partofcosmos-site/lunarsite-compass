@@ -1,4 +1,4 @@
-# 🌕 LunarSite Compass
+# LunarSite Compass
 ### Deterministic Temporal Horizon Ray-Casting & Dual-Constraint Operational Windows for CLPS Lunar South Pole Landers
 
 [![NASA Space Apps 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026%20Global%20Nominee-0b3d91.svg?style=for-the-badge&logo=nasa)](https://spaceappschallenge.org)
@@ -8,14 +8,14 @@
 [![Research Paper](https://img.shields.io/badge/Paper-Typst%20Academic%20(0%20defects)-239dad.svg?style=for-the-badge)](docs/LUNARSITE_COMPASS_RESEARCH_PAPER.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
-> **Official Challenge Track:** *CLPS Lunar Mission Browser*  
-> **Team:** Team Antigravity (Autonomous Aerospace Systems Laboratory)  
-> **Live Production Platform:** [https://lunarsite-compass.vercel.app](https://lunarsite-compass.vercel.app)  
+> **Official Challenge Track:** *CLPS Lunar Mission Browser*
+> **Team:** Team Antigravity (Autonomous Aerospace Systems Laboratory)
+> **Live Production Platform:** [https://lunarsite-compass.vercel.app](https://lunarsite-compass.vercel.app)
 > **Flight Decision Seal:** `[GREEN_GO] GO FOR TOUCHDOWN` (`SHA-256: b5c6e9fcf730ec0a0ed5b29718b2932abac26f46d5da7f2daa3d229e9827c42e`)
 
 ---
 
-## 📸 Platform Interface & Live Deployment
+## Platform Interface & Live Deployment
 
 ![LunarSite Compass Mission Control Dashboard](docs/vercel_selected_im2.png)
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 🎯 Executive Summary & The Polar Mission Problem
+## Executive Summary & The Polar Mission Problem
 
 Commercial Lunar Payload Services (CLPS) landers (e.g., Intuitive Machines Nova-C, Astrobotic Griffin, Firefly Blue Ghost), VIPER-class rovers, and Artemis human missions targeting the Lunar South Pole operate in a regime where standard planetary cartography fails catastrophically:
 1. **Extreme Grazing Sun Angles:** The Sun never rises higher than $1.54^\circ$ above the local horizon at the poles, meaning even low ridges cast shadows spanning $20\text{ to }50\text{ km}$.
@@ -35,17 +35,17 @@ Commercial Lunar Payload Services (CLPS) landers (e.g., Intuitive Machines Nova-
 
 ---
 
-## 👥 Research & Engineering Leadership
+## Research & Engineering Leadership
 
 LunarSite Compass was designed, formulated, and built by Team Antigravity to deliver mission-critical temporal decision support for lunar exploration:
 
-### 🚀 Astrodynamics & Flight Mechanics Lead
+### Astrodynamics & Flight Mechanics Lead
 - **Ephemeris Vector Calculus:** Implemented closed-form Jean Meeus astrodynamics in `engine/lunar_ephemeris.py`, calculating exact sub-solar vectors, topocentric Earth libration angles, 18.613-year retrograde draconic nodal precession ($\Omega$), and $0.259^\circ$ topocentric parallax corrections.
 - **Spherical Ray-Casting Kernel:** Built the LOLA DEM ray-casting solver in `engine/lola_terrain.py`, rigorously incorporating the physical lunar curvature drop ($\Delta z = -r^2 / 2 R_M$) and sampling radial profiles out to $26\text{ km}$ at 20m resolution.
 - **Powered Descent Initiation (PDI) Dynamics:** Modeled the 12-minute landing burn from low lunar orbit down to touchdown, computing carrier Doppler shifts ($\Delta f_D$ up to $47.4\text{ kHz}$ in X-band) and DSN 34m/70m receiver SNR margins.
 - **Multi-Objective CLPS Index:** Formulated the composite fitness scoring index balancing dual concurrency ($35\%$), solar power ($25\%$), DTE comm ($25\%$), battery freeze penalty ($10\%$), and slope stability ($5\%$).
 
-### 🎨 Cartography, Spatial Systems & Frontend Architect
+### Cartography, Spatial Systems & Frontend Architect
 - **Conformal Polar Cartography:** Developed the polar stereographic cartography engine in `engine/polar_map.py` and `web/components/PolarStereographicMap.tsx` covering $84^\circ\text{S}\text{ to }90^\circ\text{S}$ with true metric scaling, IAU Gazetteer coordinates, and dynamic sub-solar/sub-Earth horizon vectors.
 - **Next.js 14 Production Web App:** Architected the modern production frontend in `web/` with TypeScript, Tailwind CSS, Lucide icons, Three.js 3D WebGL terrain dish, and Recharts, deployed live to Vercel at [lunarsite-compass.vercel.app](https://lunarsite-compass.vercel.app).
 - **360° Cylindrical Skyline Horizon Renderer:** Developed the panoramic silhouette visualizer in `engine/horizon_panorama.py` generating cylindrical horizon profiles used by Terrain Relative Navigation (TRN) lander optical sensors.
@@ -53,7 +53,7 @@ LunarSite Compass was designed, formulated, and built by Team Antigravity to del
 
 ---
 
-## 📊 Comprehensive 8-Site Master Operational Matrix (November 2026)
+## Comprehensive 8-Site Master Operational Matrix (November 2026)
 
 All values computed from 720 hourly epochs utilizing verified **NASA JPL Horizons REST API (`DE440`)** and **NASA PDS LRO LOLA DEM**:
 
@@ -70,7 +70,7 @@ All values computed from 720 hourly epochs utilizing verified **NASA JPL Horizon
 
 ---
 
-## 🔍 Key Scientific Discovery: The Polar Rim Paradox vs. Mons Mouton Advantage
+## Key Scientific Discovery: The Polar Rim Paradox vs. Mons Mouton Advantage
 
 The empirical simulation reveals why NASA selected **Mons Mouton** for VIPER and PRIME-1 instead of the Shackleton rim:
 - **The Polar Rim Paradox:** Rims immediately adjacent to the South Pole (Connecting Ridge CR1, Peak B) experience prolonged sunlight, but their steep slopes ($14.5^\circ$) approach lander tipping thresholds. Crucially, because Earth sits within $0^\circ\text{--}2^\circ$ of the local horizon, undulating terrain causes severe communication blackout periods.
@@ -78,7 +78,7 @@ The empirical simulation reveals why NASA selected **Mons Mouton** for VIPER and
 
 ---
 
-## 🏗️ System Architecture & Repository Layout
+## System Architecture & Repository Layout
 
 ```
 lunarsite-compass/
@@ -117,11 +117,11 @@ lunarsite-compass/
 
 ---
 
-## ⚡ Quickstart & Execution
+## Quickstart & Execution
 
 ### 1. Web Application (Live on Vercel)
-Visit the live deployment directly in any modern browser:  
-🔗 **[https://lunarsite-compass.vercel.app](https://lunarsite-compass.vercel.app)**
+Visit the live deployment directly in any modern browser:
+ **[https://lunarsite-compass.vercel.app](https://lunarsite-compass.vercel.app)**
 
 ### 2. Local Python Aerospace Engine
 ```bash
@@ -156,6 +156,6 @@ npm run start
 
 ---
 
-## 📄 License
+## License
 
 - **Software License:** [MIT License](LICENSE)
